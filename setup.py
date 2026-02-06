@@ -54,7 +54,7 @@ setup(
     package_data={'jax': ['py.typed', "*.pyi", "**/*.pyi"]},
     python_requires='>=3.10',
     install_requires=[
-        f'jaxlib >={_minimum_jaxlib_version}, <={_jax_version}',
+        'jaxlib',
         'ml_dtypes>=0.4.0',
         'numpy>=1.25',
         "numpy>=1.26.0; python_version>='3.12'",
